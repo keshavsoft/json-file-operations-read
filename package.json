@@ -1,6 +1,6 @@
 {
   "name": "json-file-operations-read",
-  "version": "1.0.0",
+  "version": "1.2.1",
   "description": "Versioned JSON file read actions for Node.js.",
   "type": "module",
   "main": "./src/index.js",
